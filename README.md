@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ziaulhoquearafat/ziaulhoquearafat/blob/main/github_Banner.png" alt="Ziaul Hoque Arafat Banner" width="100%" />
+  <img src="https://github.com/ziaulhoquearafat/ziaulhoquearafat/blob/main/LinkedIn%20banner%201584%C3%97396%402x.png" />
 </p>
 
 <p align="center">
